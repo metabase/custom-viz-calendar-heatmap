@@ -8,7 +8,7 @@
 
 A Calendar Heatmap custom visualization for Metabase. Renders a GitHub-style year calendar where each cell represents a day, colored by an aggregated metric value.
 
-Requires Metabase `>= 64` and is built with `@metabase/custom-viz` 2.x.
+Requires Metabase `>= 64` and is built with `@metabase/custom-viz` 3.x.
 
 ![calendar heatmap](./assets/calendar-heatmap.webp)
 
